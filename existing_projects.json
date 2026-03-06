@@ -1,0 +1,37 @@
+[
+  {
+    "url": "https://github.com/caseboybelize501/ai-agent-platform",
+    "type": "AI Agent Platform",
+    "signals": [
+      "AI Agent Infrastructure"
+    ]
+  },
+  {
+    "url": "https://github.com/caseboybelize501/rust-system-tools",
+    "type": "System Software",
+    "signals": [
+      "Rust-based System Software"
+    ]
+  },
+  {
+    "url": "https://github.com/caseboybelize501/python-ml-pipeline",
+    "type": "Machine Learning",
+    "signals": [
+      "ML Pipeline Development"
+    ]
+  },
+  {
+    "url": "https://github.com/caseboybelize501/game-engine",
+    "type": "Interactive Systems",
+    "signals": [
+      "Interactive Systems"
+    ]
+  },
+  {
+    "url": "https://github.com/caseboybelize501/edge-computing-framework",
+    "type": "Edge Computing",
+    "signals": [
+      "Edge AI Infrastructure"
+    ]
+  }
+]

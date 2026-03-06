@@ -1,0 +1,22 @@
+{
+  "default_backend": "vLLM",
+  "available_backends": {
+    "ollama": {
+      "type": "single-user",
+      "description": "Local development and prototyping"
+    },
+    "llama.cpp": {
+      "type": "cpu-inference",
+      "description": "CPU inference / offload environments"
+    },
+    "vLLM": {
+      "type": "multi-user",
+      "description": "Multi-user production workloads"
+    },
+    "ExLlamaV2": {
+      "type": "nvidia-gpu",
+      "description": "NVIDIA multi-GPU quantized inference"
+    }
+  },
+  "system_profile": "SystemProfile.json"
+}
